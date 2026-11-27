@@ -1,4 +1,4 @@
 <resources>
     <string name="app_name">Megas Auto</string>
     <string name="service_desc">Lê e responde aos menus USSD para fazer a transferência de megas.</string>
-</resources>strings.xml
+</resources>
