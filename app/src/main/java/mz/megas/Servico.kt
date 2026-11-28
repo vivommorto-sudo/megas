@@ -68,4 +68,4 @@ class SmsReceiver : BroadcastReceiver() {
         val corpo = msgs.joinToString("") { it.messageBody ?: "" }
         Engine.onSms(ctx.applicationContext, de, corpo)
     }
-}Servico.kt
+}
