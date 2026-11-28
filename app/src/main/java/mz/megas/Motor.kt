@@ -217,4 +217,4 @@ object Engine {
         else fechar(t, classificar(ctx, msg), msg)
         proximo(ctx)
     }
-}Motor.kt
+}
